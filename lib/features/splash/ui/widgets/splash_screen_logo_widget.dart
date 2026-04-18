@@ -15,22 +15,18 @@ class SplashScreenLogoWidget extends StatelessWidget {
             width: 150,
             height: 150,
             decoration: BoxDecoration(
-              color: ThemingColors.primary.withAlpha(15),
+              color: kPrimary.withAlpha(15),
               borderRadius: BorderRadius.circular(50),
             ),
 
-            child: const Icon(
-              Icons.link,
-              color: ThemingColors.onPrimary,
-              size: 50,
-            ),
+            child: const Icon(Icons.link, color: kOnPrimary, size: 50),
           ),
         ),
         Container(
           width: 130,
           height: 130,
           decoration: BoxDecoration(
-            color: ThemingColors.onPrimary,
+            color: kOnPrimary,
             borderRadius: BorderRadius.circular(40),
           ),
         ),
@@ -39,9 +35,7 @@ class SplashScreenLogoWidget extends StatelessWidget {
           left: 50,
           child: Stack(
             alignment: Alignment.center,
-            children: [
-              Icon(Icons.messenger, color: ThemingColors.primary, size: 70),
-            ],
+            children: [Icon(Icons.messenger, color: kPrimary, size: 70)],
           ),
         ),
         Positioned(
@@ -49,7 +43,7 @@ class SplashScreenLogoWidget extends StatelessWidget {
           left: 30,
           child: Icon(
             Icons.messenger,
-            color: ThemingColors.tertiary.withAlpha(180),
+            color: kTertiary.withAlpha(180),
             size: 55,
           ),
         ),

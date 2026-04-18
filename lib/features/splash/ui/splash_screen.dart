@@ -1,16 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:linky_app/core/theming/theming_colors.dart';
-import 'package:linky_app/features/auth/sign_in/ui/sign_in_screen.dart';
 import 'package:linky_app/core/shared/widgets/general_custom_button_widget.dart';
 import 'package:linky_app/features/splash/ui/widgets/splash_screen_logo_widget.dart';
 
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});
-
+  static String id = "/";
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: ThemingColors.background,
+      backgroundColor: kBackground,
       body: Center(
         child: Column(
           mainAxisAlignment: .center,
@@ -23,7 +22,7 @@ class SplashScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: 24,
                 fontWeight: FontWeight.bold,
-                color: ThemingColors.primary,
+                color: kPrimary,
                 fontFamily: 'Stick No Bills ExtraLight',
               ),
             ),
@@ -32,7 +31,7 @@ class SplashScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: 24,
                 fontWeight: FontWeight.bold,
-                color: ThemingColors.tertiary,
+                color: kTertiary,
                 fontFamily: 'Stick No Bills ExtraLight',
               ),
             ),
@@ -42,7 +41,7 @@ class SplashScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: 24,
                 fontWeight: FontWeight.bold,
-                color: ThemingColors.secondary.withAlpha(80),
+                color: kSecondary.withAlpha(80),
                 fontFamily: 'Stick No Bills ExtraLight',
               ),
             ),
@@ -51,7 +50,7 @@ class SplashScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: 24,
                 fontWeight: FontWeight.bold,
-                color: ThemingColors.secondary.withAlpha(80),
+                color: kSecondary.withAlpha(80),
                 fontFamily: 'Stick No Bills ExtraLight',
               ),
             ),
@@ -59,19 +58,16 @@ class SplashScreen extends StatelessWidget {
             GeneralCustomButtonWidget(
               width: 350,
               hight: 70,
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => const SignInScreen()),
-              ),
+              onTap: () => Navigator.pushNamed(context, "/signIn"),
               txt: "ابدء المحادثة",
-              buttonColor: ThemingColors.primary,
+              buttonColor: kPrimary,
               icon: Icons.arrow_back,
               borderRadius: 35,
-              inColor: ThemingColors.background,
+              inColor: kBackground,
             ),
             Text(
               "اصدار تجريبى - 2024  © Linky All rights reserved",
-              style: TextStyle(color: ThemingColors.primary.withAlpha(200)),
+              style: TextStyle(color: kPrimary.withAlpha(200)),
             ),
             Spacer(flex: 2),
           ],

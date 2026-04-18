@@ -8,12 +8,7 @@ import 'package:linky_app/features/auth/sign_in/ui/widgets/social_media_log_in_w
 class SignInScreen extends StatelessWidget {
   const SignInScreen({super.key});
 
-  // // الألوان المستخرجة من التصميم
-  // static const Color primaryColor = Color(0xFF704214);
-  // static const Color inputFillColor = Color(
-  //   0xFFFFF3E0,
-  // ); // درجة فاتحة من البرتقالي/البيج
-  // static const Color textColor = Color(0xFF1A1A1A);
+  static String id = "/signIn";
 
   @override
   Widget build(BuildContext context) {
@@ -29,7 +24,7 @@ class SignInScreen extends StatelessWidget {
               Center(
                 child: const Icon(
                   Icons.mark_unread_chat_alt_rounded,
-                  color: ThemingColors.secondary,
+                  color: kSecondary,
                   size: 40,
                 ),
               ),
@@ -39,7 +34,7 @@ class SignInScreen extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 28,
                   fontWeight: FontWeight.bold,
-                  color: ThemingColors.onSurface,
+                  color: kOnSurface,
                 ),
               ),
               const Text(
@@ -72,7 +67,7 @@ class SignInScreen extends StatelessWidget {
                     onPressed: () {},
                     child: const Text(
                       'نسيت كلمة المرور؟',
-                      style: TextStyle(color: ThemingColors.tertiary),
+                      style: TextStyle(color: kTertiary),
                     ),
                   ),
                   const Text(
@@ -93,7 +88,7 @@ class SignInScreen extends StatelessWidget {
                 width: 350,
                 hight: 70,
                 txt: 'تسجيل الدخول',
-                buttonColor: ThemingColors.tertiary,
+                buttonColor: kTertiary,
                 icon: Icons.arrow_back,
                 borderRadius: 50,
                 inColor: Colors.white,
@@ -124,11 +119,13 @@ class SignInScreen extends StatelessWidget {
                 mainAxisAlignment: .center,
                 children: [
                   TextButton(
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.pushNamed(context, "/signUp");
+                    },
                     child: const Text(
                       'أنشئ حساباً جديداً!',
                       style: TextStyle(
-                        color: ThemingColors.tertiary,
+                        color: kTertiary,
                         fontWeight: FontWeight.bold,
                       ),
                     ),

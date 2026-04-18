@@ -4,11 +4,10 @@ enum RoutingNames {
   signUp("/sign-up"),
   forgotPassword("/forgot-password"),
   chat("/chat"),
-  splash("/splash"),
+  splash("/"),
   settings("/settings"),
   onboarding("/onboarding");
 
-  const RoutingNames(String route);
+  final String route;
+  const RoutingNames(this.route);
 }
- 
-// Example usage: RoutingNames.home.route
